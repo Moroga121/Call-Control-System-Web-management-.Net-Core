@@ -1,0 +1,40 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "Sistema de Control de Llamadas Telefonicas\\Sistema de Control de Llamadas Telefonicas.csproj",
+        "Action": "Start",
+        "DebugTarget": "IIS Express (Microsoft Edge)"
+      },
+      {
+        "Path": "WS_Mostrar_Datos\\",
+        "Action": "Start"
+      },
+      {
+        "Path": "WS_Recarga_Pagos\\",
+        "Action": "Start"
+      },
+      {
+        "Path": "WS_Autentication1\\",
+        "Action": "Start"
+      },
+      {
+        "Path": "WS_Autentication2\\",
+        "Action": "Start"
+      },
+      {
+        "Path": "WS_Proveedor1\\",
+        "Action": "Start"
+      },
+      {
+        "Path": "WS_Proveedor2\\",
+        "Action": "Start"
+      },
+      {
+        "Path": "WS_Proveedor3\\",
+        "Action": "Start"
+      }
+    ]
+  }
+]

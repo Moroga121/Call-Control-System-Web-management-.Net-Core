@@ -1,0 +1,118 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Master_Page.master.cs" Inherits="Sistema_de_Control_de_Llamadas_Telefonicas.Master_Page" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <link href="css/Principal.css" rel="stylesheet" />
+
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <header class="header">
+
+                <a href='<%= ResolveUrl("~/Principal.aspx") %>' class="logo">
+                    <img src="<%= ResolveUrl("~/imagenes/Logo.png") %>" alt="M&I Network Logo" class="logo-img" />
+                </a>
+
+
+                <nav class="navbar">
+
+                    <!-- Links Admins -->
+
+                    <a id="Link_Nueva_Linea" runat="server" href="Frm_Nueva_Linea.aspx">Nueva línea</a>
+                    <a id="Link_Activar_Linea" runat="server" href="Frm_Activar_Linea.aspx">Activar línea</a>
+                    <a id="Link_Desactivar_Linea" runat="server" href="Frm_Desactivar_Linea.aspx">Desactivar línea</a>
+                    <a id="Link_Clacular_Facturacion" runat="server" href="Frm_Calculo_Factura_Postpago.aspx">Calcular Facturacion</a>
+                    <a id="Link_Agregar_Nuevos_Admins" runat="server" href="Frm_Registrar_Administradores.aspx">Agregar Nuevos Administradores</a>
+
+                    <!-- Links Admins -->
+
+                    <!--------------------------------------------------------------------------------------------------------------------------------------------->
+
+                    <!-- Links Clientes -->
+
+                    <a id="Link_Mostrar_Lineas" runat="server" href="Clientes/Frm_Mostrar_Lineas.aspx">Mostrar líneas Activas</a>
+                    <a id="Link_Recarga_Saldo" runat="server" href="Clientes/Frm_Recargar.aspx">Recarga de Saldo</a>
+                    <a id="Link_Pagar_Factura" runat="server" href="Clientes/Frm_Pagar_Factura.aspx">Pagar Facturas</a>
+                    <a id="Link_Devolucion_Lineas" runat="server" href="Clientes\Frm_Devolucion_Lineas.aspx">Devolución de líneas</a>
+
+
+                    <!-- Links Clientes -->
+
+                </nav>
+                <div class="btn">
+
+                    <asp:Button ID="btn_CerrarSesion" runat="server" Text="Salir del Sitio" OnClick="btn_CerrarSesion_Click" />
+
+                </div>
+
+                <div id="Label_Msj">
+
+                    <asp:Label ID="lbl_msj" runat="server" Text=""></asp:Label>
+
+                </div>
+
+            </header>
+
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+            <footer class="footer">
+                <div class="footer-content">
+
+                    <!-- Logo y nombre -->
+                    <div class="footer-brand">
+                        <a href="<%= ResolveUrl("~/Principal.aspx") %>" class="footer-logo">
+                            <img src="<%= ResolveUrl("~/imagenes/Logo.png") %>" alt="M&I Network Logo" class="footer-logo-img" />
+                        </a>
+                        <h3>M&I Network</h3>
+                        <p>Comunicación sin límites, administración sin complicaciones.</p>
+                    </div>
+
+                    <!-- Redes sociales -->
+                    <div class="social-links" style="margin: 20px 0;">
+                        <a href="https://facebook.com" target="_blank" style="margin: 0 10px;">
+                            <img src='<%= ResolveUrl("~/imagenes/FacebookLogo.png") %>' alt="Facebook" style="width: 30px; height: 30px;">
+                        </a>
+                        <a href="https://twitter.com" target="_blank" style="margin: 0 10px;">
+                            <img src='<%= ResolveUrl("~/imagenes/XLogo.png") %>' alt="Twitter" style="width: 30px; height: 30px;">
+                        </a>
+                        <a href="https://instagram.com" target="_blank" style="margin: 0 10px;">
+                            <img src='<%= ResolveUrl("~/imagenes/InstagramLogo.png") %>' alt="Instagram" style="width: 30px; height: 30px;">
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" style="margin: 0 10px;">
+                            <img src='<%= ResolveUrl("~/imagenes/LinkedinLogo.png") %>' alt="LinkedIn" style="width: 30px; height: 30px;">
+                        </a>
+                    </div>
+
+                    <!-- Menú de navegación -->
+
+                    <nav class="footer-nav">
+                        <a href="Principal.aspx">Inicio</a> |
+                        <a href="#">Acerca De</a>
+                    </nav>
+
+                    <!-- Información de contacto -->
+
+                    <div class="contact-info" style="margin: 20px 0;">
+                        <p>Contacto: <a href="mailto:contacto@MyINetwork.com">contacto@M&INetwork.com</a> | Teléfono: +506 2551-8675</p>
+                        <p>"La comunicación es el hilo que conecta personas y oportunidades."</p>
+                    </div>
+
+                    <!-- Créditos y derechos -->
+
+                    <div class="footer-bottom">
+                        <p>© 2025 M&I Network. Todos los derechos reservados.</p>
+                        <p style="font-size: 0.8em; margin-top: 10px;">Diseñado y desarrollado por [Isaac Fernández Brenes] [Gabriel Rodriguez Mora]</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </form>
+</body>
+</html>

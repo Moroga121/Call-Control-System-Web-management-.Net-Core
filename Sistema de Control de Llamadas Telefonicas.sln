@@ -1,0 +1,216 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sistema de Control de Llamadas Telefonicas", "Sistema de Control de Llamadas Telefonicas\Sistema de Control de Llamadas Telefonicas.csproj", "{C6A8D20F-A0D4-4296-A615-A75BAD26D03E}"
+	ProjectSection(ProjectDependencies) = postProject
+		{181FE6C7-3FBF-74E8-DE85-E22EE83EF2F9} = {181FE6C7-3FBF-74E8-DE85-E22EE83EF2F9}
+		{2182AEB5-8DFC-F268-01BE-3349E5833FE3} = {2182AEB5-8DFC-F268-01BE-3349E5833FE3}
+		{632A2BA8-E292-1234-CDD7-5C35ECBAD531} = {632A2BA8-E292-1234-CDD7-5C35ECBAD531}
+		{7444A96C-3009-25A4-E9A1-548C5B2C7D5B} = {7444A96C-3009-25A4-E9A1-548C5B2C7D5B}
+		{8CBFF4A5-EC65-9F39-AC0F-F4194BE37C51} = {8CBFF4A5-EC65-9F39-AC0F-F4194BE37C51}
+		{D53DA75C-61A1-4FC7-0391-689F40A97610} = {D53DA75C-61A1-4FC7-0391-689F40A97610}
+		{E1486D31-BE33-E777-B19D-A0041AF4F2AD} = {E1486D31-BE33-E777-B19D-A0041AF4F2AD}
+	EndProjectSection
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "WS_Autentication1(2)", "WS_Autentication1\", "{D53DA75C-61A1-4FC7-0391-689F40A97610}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_55632"
+		Debug.AspNetCompiler.PhysicalPath = "WS_Autentication1\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_55632\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_55632"
+		Release.AspNetCompiler.PhysicalPath = "WS_Autentication1\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_55632\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "55632"
+		SlnRelativePath = "WS_Autentication1\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "WS_Autentication2", "WS_Autentication2\", "{8CBFF4A5-EC65-9F39-AC0F-F4194BE37C51}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_55947"
+		Debug.AspNetCompiler.PhysicalPath = "WS_Autentication2\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_55947\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_55947"
+		Release.AspNetCompiler.PhysicalPath = "WS_Autentication2\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_55947\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "55947"
+		SlnRelativePath = "WS_Autentication2\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "WS_Mostrar_Datos", "WS_Mostrar_Datos\", "{181FE6C7-3FBF-74E8-DE85-E22EE83EF2F9}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_56067"
+		Debug.AspNetCompiler.PhysicalPath = "WS_Mostrar_Datos\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_56067\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_56067"
+		Release.AspNetCompiler.PhysicalPath = "WS_Mostrar_Datos\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_56067\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "56067"
+		SlnRelativePath = "WS_Mostrar_Datos\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "WS_Proveedor1(1)", "WS_Proveedor1\", "{E1486D31-BE33-E777-B19D-A0041AF4F2AD}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_50996"
+		Debug.AspNetCompiler.PhysicalPath = "WS_Proveedor1\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_50996\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_50996"
+		Release.AspNetCompiler.PhysicalPath = "WS_Proveedor1\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_50996\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "50996"
+		SlnRelativePath = "WS_Proveedor1\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "WS_Proveedor2", "WS_Proveedor2\", "{2182AEB5-8DFC-F268-01BE-3349E5833FE3}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_52637"
+		Debug.AspNetCompiler.PhysicalPath = "WS_Proveedor2\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_52637\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_52637"
+		Release.AspNetCompiler.PhysicalPath = "WS_Proveedor2\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_52637\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "52637"
+		SlnRelativePath = "WS_Proveedor2\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "WS_Proveedor3", "WS_Proveedor3\", "{632A2BA8-E292-1234-CDD7-5C35ECBAD531}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_51031"
+		Debug.AspNetCompiler.PhysicalPath = "WS_Proveedor3\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_51031\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_51031"
+		Release.AspNetCompiler.PhysicalPath = "WS_Proveedor3\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_51031\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "51031"
+		SlnRelativePath = "WS_Proveedor3\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "WS_Recarga_Pagos", "WS_Recarga_Pagos\", "{7444A96C-3009-25A4-E9A1-548C5B2C7D5B}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_53199"
+		Debug.AspNetCompiler.PhysicalPath = "WS_Recarga_Pagos\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_53199\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_53199"
+		Release.AspNetCompiler.PhysicalPath = "WS_Recarga_Pagos\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_53199\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "53199"
+		SlnRelativePath = "WS_Recarga_Pagos\"
+		DefaultWebSiteLanguage = "Visual C#"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6A8D20F-A0D4-4296-A615-A75BAD26D03E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6A8D20F-A0D4-4296-A615-A75BAD26D03E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6A8D20F-A0D4-4296-A615-A75BAD26D03E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6A8D20F-A0D4-4296-A615-A75BAD26D03E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D53DA75C-61A1-4FC7-0391-689F40A97610}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D53DA75C-61A1-4FC7-0391-689F40A97610}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D53DA75C-61A1-4FC7-0391-689F40A97610}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{D53DA75C-61A1-4FC7-0391-689F40A97610}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{8CBFF4A5-EC65-9F39-AC0F-F4194BE37C51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CBFF4A5-EC65-9F39-AC0F-F4194BE37C51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CBFF4A5-EC65-9F39-AC0F-F4194BE37C51}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CBFF4A5-EC65-9F39-AC0F-F4194BE37C51}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{181FE6C7-3FBF-74E8-DE85-E22EE83EF2F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{181FE6C7-3FBF-74E8-DE85-E22EE83EF2F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{181FE6C7-3FBF-74E8-DE85-E22EE83EF2F9}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{181FE6C7-3FBF-74E8-DE85-E22EE83EF2F9}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{E1486D31-BE33-E777-B19D-A0041AF4F2AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1486D31-BE33-E777-B19D-A0041AF4F2AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1486D31-BE33-E777-B19D-A0041AF4F2AD}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1486D31-BE33-E777-B19D-A0041AF4F2AD}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{2182AEB5-8DFC-F268-01BE-3349E5833FE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2182AEB5-8DFC-F268-01BE-3349E5833FE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2182AEB5-8DFC-F268-01BE-3349E5833FE3}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{2182AEB5-8DFC-F268-01BE-3349E5833FE3}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{632A2BA8-E292-1234-CDD7-5C35ECBAD531}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{632A2BA8-E292-1234-CDD7-5C35ECBAD531}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{632A2BA8-E292-1234-CDD7-5C35ECBAD531}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{632A2BA8-E292-1234-CDD7-5C35ECBAD531}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{7444A96C-3009-25A4-E9A1-548C5B2C7D5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7444A96C-3009-25A4-E9A1-548C5B2C7D5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7444A96C-3009-25A4-E9A1-548C5B2C7D5B}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{7444A96C-3009-25A4-E9A1-548C5B2C7D5B}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6BBE60E8-2669-479E-ACF0-404635C00F95}
+	EndGlobalSection
+EndGlobal

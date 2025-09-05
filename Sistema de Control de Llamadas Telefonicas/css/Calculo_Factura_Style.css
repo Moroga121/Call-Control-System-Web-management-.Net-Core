@@ -1,0 +1,203 @@
+﻿/* === Estilos Generales del Body === */
+body {
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600"><rect fill="%23667eea" width="1000" height="600"/><circle fill="%23764ba2" cx="200" cy="150" r="80" opacity="0.3"/><circle fill="%23667eea" cx="800" cy="450" r="120" opacity="0.2"/></svg>');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* === Contenedor General del Formulario === */
+.formulario-lineas {
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* === Título Principal === */
+#Titulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+    #Titulo h1 {
+        font-size: 2em;
+        font-weight: bold;
+        color: black;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+        animation: fadeInUp 0.8s ease-out;
+        position: relative;
+    }
+
+        #Titulo h1::after {
+            content: '';
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(45deg, #f2a73d, #ff6b6b);
+            display: block;
+            margin: 12px auto 0 auto;
+            border-radius: 2px;
+        }
+
+/* === Bloques de Fecha y Calendarios === */
+#Fecha_Calculo,
+#Fecha_Maxima {
+    max-width: 500px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+    #Fecha_Calculo label,
+    #Fecha_Maxima label {
+        font-weight: 600;
+        color: black;
+    }
+
+    /* Calendarios ASP.NET */
+    #Fecha_Calculo table,
+    #Fecha_Maxima table {
+        border-collapse: collapse;
+        background: #fff;
+        border: 2px solid #f2a73d;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    #Fecha_Calculo td,
+    #Fecha_Maxima td {
+        padding: 5px;
+        text-align: center;
+        font-size: 0.9em;
+        cursor: pointer;
+    }
+
+    #Fecha_Calculo a,
+    #Fecha_Maxima a {
+        text-decoration: none;
+        color: #333;
+    }
+
+        #Fecha_Calculo a:hover,
+        #Fecha_Maxima a:hover {
+            background-color: #f2a73d;
+            color: white;
+        }
+
+/* === Botón de Cálculo === */
+#Botón {
+    text-align: center;
+    margin: 20px 0;
+}
+
+    #Botón input,
+    #Botón button,
+    #Botón asp:Button {
+        padding: 10px 25px;
+        background: linear-gradient(45deg, #f2a73d, #ff6b6b);
+        color: white;
+        font-weight: bold;
+        font-size: 1em;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        box-shadow: 0 4px 10px rgba(242,167,61,0.2);
+        transition: all 0.3s ease;
+    }
+
+        #Botón input:hover,
+        #Botón button:hover {
+            background: linear-gradient(45deg, #ff6b6b, #f2a73d);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(242,167,61,0.3);
+        }
+
+/* === GridView - Tabla de Planes === */
+.tabla-lineas,
+#gv_planes {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+    /* Encabezados de tabla */
+    .tabla-lineas th,
+    #gv_planes th {
+        background: linear-gradient(45deg, #f2a73d, #ff6b6b);
+        color: white;
+        text-align: left;
+        padding: 14px;
+        font-size: 15px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    /* Filas de tabla */
+    .tabla-lineas td,
+    #gv_planes td {
+        padding: 12px;
+        border-bottom: 1px solid #eee;
+        color: #333;
+        font-size: 14px;
+    }
+
+    .tabla-lineas tr:hover,
+    #gv_planes tr:hover {
+        background-color: #fff5e0;
+        transition: 0.2s ease-in-out;
+    }
+
+    .tabla-lineas tr:last-child td,
+    #gv_planes tr:last-child td {
+        border-bottom: none;
+    }
+
+    /* Botones dentro de GridView */
+    .tabla-lineas a,
+    .tabla-lineas input[type="submit"],
+    #gv_planes a,
+    #gv_planes input[type="submit"] {
+        display: inline-block;
+        padding: 8px 15px;
+        background: linear-gradient(45deg, #f2a73d, #ff6b6b);
+        color: white !important;
+        font-weight: bold;
+        font-size: 0.9em;
+        border-radius: 8px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 10px rgba(242,167,61,0.2);
+    }
+
+        .tabla-lineas a:hover,
+        .tabla-lineas input[type="submit"]:hover,
+        #gv_planes a:hover,
+        #gv_planes input[type="submit"]:hover {
+            background: linear-gradient(45deg, #ff6b6b, #f2a73d);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(242,167,61,0.3);
+        }
+
+/* === Animación FadeInUp === */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

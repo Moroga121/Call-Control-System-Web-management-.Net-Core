@@ -1,0 +1,235 @@
+﻿/* === Estilos Generales de Página === */
+body {
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600"><rect fill="%23667eea" width="1000" height="600"/><circle fill="%23764ba2" cx="200" cy="150" r="80" opacity="0.3"/><circle fill="%23667eea" cx="800" cy="450" r="120" opacity="0.2"/></svg>');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    padding: 20px;
+    margin: 0;
+}
+
+/* === Títulos === */
+h1 {
+    text-align: center;
+    margin: 30px 0 20px 0;
+    font-size: 2em;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    animation: fadeInUp 0.8s ease-out;
+    position: relative;
+}
+
+    h1::after {
+        content: '';
+        width: 100px;
+        height: 4px;
+        background: linear-gradient(45deg, #f2a73d, #ff6b6b);
+        display: block;
+        margin: 12px auto 0 auto;
+        border-radius: 2px;
+    }
+
+/* === Formulario Lineas === */
+.formulario-lineas {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Contenedor Título */
+#Titulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+    #Titulo h1 {
+        font-size: 2em;
+        color: black;
+        font-weight: bold;
+    }
+
+/* Contenedores de Campos */
+#Numero, #ID_Tel, #ID_Tar, #Tipo_Linea, #ID_Cliente {
+    max-width: 500px;
+    margin: 15px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+    /* Etiquetas de Campos */
+    #Numero label, #ID_Tel label, #ID_Tar label, #Tipo_Linea label, #ID_Cliente label {
+        font-weight: 600;
+        color: black;
+    }
+
+    /* Inputs y Selects */
+    #Numero input[type="text"],
+    #ID_Tel input[type="text"],
+    #ID_Tar input[type="text"],
+    #Tipo_Linea select,
+    #Tipo_Linea input[type="text"],
+    #ID_Cliente input[type="text"] {
+        padding: 10px;
+        border: 2px solid #f2a73d;
+        border-radius: 8px;
+        outline: none;
+        font-size: 1em;
+        transition: all 0.3s ease;
+    }
+
+        #Numero input[type="text"]:focus,
+        #ID_Tel input[type="text"]:focus,
+        #ID_Tar input[type="text"]:focus,
+        #Tipo_Linea select:focus,
+        #Tipo_Linea input[type="text"]:focus,
+        #ID_Cliente input[type="text"]:focus {
+            border-color: black;
+            box-shadow: 0 0 8px rgba(242, 167, 61, 0.5);
+        }
+
+/* Placeholder estilizado */
+input::placeholder {
+    color: #666;
+    font-style: italic;
+}
+
+/* === Botones === */
+button, input[type="submit"], .formulario-lineas input[type="button"], .formulario-lineas input[type="submit"] {
+    background: linear-gradient(45deg, #f2a73d, #ff6b6b);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+    button:hover, input[type="submit"]:hover, .formulario-lineas input[type="button"]:hover, .formulario-lineas input[type="submit"]:hover {
+        background: black;
+        color: white;
+    }
+
+/* === GridView / Tablas === */
+.tabla-lineas,
+#gvLineas,
+#gvLineas {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+    .tabla-lineas th,
+    #gvLineas th,
+    #gvLineas th {
+        background: linear-gradient(45deg, #f2a73d, #ff6b6b);
+        color: white;
+        text-align: left;
+        padding: 14px;
+        font-size: 15px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .tabla-lineas td,
+    #gvLineas td,
+    #gvLineas td {
+        padding: 12px;
+        border-bottom: 1px solid #eee;
+        color: #333;
+        font-size: 14px;
+    }
+
+    .tabla-lineas tr:hover,
+    #gvLineas tr:hover,
+    #gvLineas tr:hover {
+        background-color: #fff5e0;
+        transition: 0.2s ease-in-out;
+    }
+
+    .tabla-lineas tr:last-child td,
+    #gvLineas tr:last-child td,
+    #gvLineas tr:last-child td {
+        border-bottom: none;
+    }
+
+    .tabla-lineas .empty {
+        text-align: center;
+        padding: 15px;
+        color: #999;
+        font-style: italic;
+    }
+
+    /* Botón seleccionar solo en GridView */
+    #gv_lineas_prepago a,
+    #gv_lineas_prepago input[type="submit"],
+    #gv_lineas_postpago a,
+    #gv_lineas_postpago input[type="submit"],
+    .tabla-lineas a,
+    .tabla-lineas input[type="submit"] {
+        display: inline-block;
+        padding: 8px 15px;
+        background: linear-gradient(45deg, #f2a73d, #ff6b6b);
+        color: white !important;
+        font-weight: bold;
+        font-size: 0.9em;
+        border-radius: 8px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 10px rgba(242,167,61,0.2);
+    }
+
+        #gv_lineas_prepago a:hover,
+        #gv_lineas_prepago input[type="submit"]:hover,
+        #gv_lineas_postpago a:hover,
+        #gv_lineas_postpago input[type="submit"]:hover,
+        .tabla-lineas a:hover,
+        .tabla-lineas input[type="submit"]:hover {
+            background: linear-gradient(45deg, #ff6b6b, #f2a73d);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(242,167,61,0.3);
+        }
+
+
+/* === Responsivo === */
+@media (max-width: 600px) {
+    #Numero, #ID_Tel, #ID_Tar, #Tipo_Linea {
+        max-width: 90%;
+    }
+
+    #Titulo h1 {
+        font-size: 1.6em;
+    }
+
+    .tabla-lineas th, .tabla-lineas td,
+    #gvLineas th, #gvLineas td,
+    #gvLineas th, #gvLineas td {
+        font-size: 13px;
+        padding: 8px;
+    }
+}
+
+/* === Animaciones === */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,249 @@
+﻿/* === CSS Combinado Formulario Recarga === */
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600"><rect fill="%23667eea" width="1000" height="600"/><circle fill="%23764ba2" cx="200" cy="150" r="80" opacity="0.3"/><circle fill="%23667eea" cx="800" cy="450" r="120" opacity="0.2"/></svg>');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Contenedor principal */
+.formulario-lineas {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(8px);
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Título */
+#Titulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+    #Titulo h1 {
+        font-size: 2em;
+        font-weight: bold;
+        color: black;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    #Titulo::after {
+        content: '';
+        width: 100px;
+        height: 4px;
+        background: linear-gradient(45deg, #f2a73d, #ff6b6b);
+        display: block;
+        margin: 15px auto 0 auto;
+        border-radius: 2px;
+    }
+
+/* Campos generales */
+#Numero_Tarjeta,
+#Numero_Telefono,
+#Nombre_Dueño,
+#Fecha_Vencimiento,
+#Codigo_Seguridad,
+#Monto_Recarga {
+    max-width: 500px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+    /* Etiquetas */
+    #Numero_Tarjeta label,
+    #Numero_Telefono label,
+    #Nombre_Dueño label,
+    #Fecha_Vencimiento label,
+    #Codigo_Seguridad label,
+    #Monto_Recarga label {
+        font-weight: 600;
+        color: black;
+    }
+
+/* Inputs generales */
+input[type="text"], input[type="tel"], input[type="number"] {
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1em;
+    background: rgba(255,255,255,0.9);
+    transition: all 0.3s ease;
+}
+
+/* Hover y focus vivos */
+input:hover {
+    border-color: #f2a73d;
+    box-shadow: 0 4px 12px rgba(242,167,61,0.2);
+}
+
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 12px rgba(102, 126, 234, 0.4);
+    transform: translateY(-1px);
+}
+
+/* Estilos especiales */
+#txt_numero_tarjeta {
+    letter-spacing: 1px;
+    font-family: 'Courier New', monospace;
+}
+
+#txt_codigo_seguridad {
+    max-width: 150px;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-family: 'Courier New', monospace;
+}
+
+#txt_monto_recarga {
+    text-align: right;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Fecha de vencimiento */
+#Fecha_Vencimiento div {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.2em;
+    color: black;
+}
+
+#Fecha_Vencimiento input {
+    width: 70px;
+    text-align: center;
+}
+
+/* Botón */
+#Botón {
+    text-align: center;
+    margin-top: 30px;
+}
+
+    #Botón button,
+    #Botón input[type="submit"],
+    #Botón input[type="button"] {
+        background: linear-gradient(45deg, #f2a73d, #ff6b6b);
+        color: white;
+        padding: 14px 30px;
+        border: none;
+        border-radius: 10px;
+        font-size: 1.1em;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 6px 18px rgba(242,167,61,0.3);
+    }
+
+        #Botón button:hover {
+            background: linear-gradient(45deg, #ff6b6b, #f2a73d);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 22px rgba(242,167,61,0.4);
+        }
+
+/* GridView / Tabla */
+.tabla-lineas, #gv_lineas_prepago {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+    .tabla-lineas th, #gv_lineas_prepago th {
+        background: #f2a73d;
+        color: white;
+        text-align: left;
+        padding: 14px;
+        font-size: 15px;
+        text-transform: uppercase;
+    }
+
+    .tabla-lineas td, #gv_lineas_prepago td {
+        padding: 12px;
+        border-bottom: 1px solid #eee;
+        color: #333;
+        font-size: 14px;
+    }
+
+    .tabla-lineas tr:hover, #gv_lineas_prepago tr:hover {
+        background-color: #fff5e0;
+        transition: 0.2s ease-in-out;
+    }
+
+    .tabla-lineas tr:last-child td, #gv_lineas_prepago tr:last-child td {
+        border-bottom: none;
+    }
+
+    #gv_lineas_prepago td:first-child {
+        font-weight: bold;
+        color: #667eea;
+    }
+
+    #gv_lineas_prepago td:last-child {
+        font-weight: bold;
+        color: #51cf66;
+        text-align: right;
+    }
+
+        #gv_lineas_prepago td:last-child::before {
+            content: '₡';
+            margin-right: 5px;
+        }
+
+/* Mensajes */
+#lblMensaje {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1em;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.error-message {
+    background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+    color: white;
+}
+
+.success-message {
+    background: linear-gradient(45deg, #51cf66, #40c057);
+    color: white;
+}
+
+/* Animación */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
